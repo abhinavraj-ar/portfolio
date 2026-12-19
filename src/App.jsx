@@ -138,7 +138,7 @@ function App() {
                   <div className="project-visual">
                     <div className="visual-grid" />
                     {project.featured
-                      ? <><img className="voxel-screenshot" src="/voxelstrike-gameplay.webp" alt="Voxelstrike 3D first-person gameplay screenshot" /><span className="scene-caption">VOXELSTRIKE / TACTICAL FPS</span></>
+                      ? <><img className="voxel-screenshot" src="./voxelstrike-gameplay.png" alt="Voxelstrike 3D first-person gameplay screenshot" /><span className="scene-caption">VOXELSTRIKE / TACTICAL FPS</span></>
                       : <div className="project-symbol">{project.number === "02" ? <Layers3 /> : project.number === "03" ? <Code2 /> : <Gamepad2 />}</div>}
                     <span className="visual-number">{project.number}</span>
                   </div>
@@ -154,7 +154,7 @@ function App() {
           <div className="gameplay-preview">
             <div className="gameplay-heading"><span>VOXELSTRIKE / GAMEPLAY CAPTURE</span><a href="https://istebits.github.io/voxelstrike/" target="_blank" rel="noreferrer">PLAY THE GAME <ArrowUpRight size={14} /></a></div>
             <video controls playsInline preload="metadata" poster="/voxelstrike-gameplay.webp">
-              <source src="/voxelstrike-gameplay.mp4" type="video/mp4" />
+              <source src="./voxelstrike-gameplay.mp4" type="video/mp4" />
               Your browser does not support the video element.
             </video>
             <p>Watch a short gameplay capture, or open the live browser game.</p>
