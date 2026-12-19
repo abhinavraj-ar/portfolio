@@ -21,23 +21,7 @@ const projects = [
     type: "HARDWARE / SOFTWARE",
     description: "An automated system concept designed to warn users about potential dooring accidents using radar sensing.",
     tags: ["IoT", "Embedded Systems"],
-    href: "https://github.com/abhinavraj-ar/Dooring_Defense"
-  },
-  {
-    number: "03",
-    name: "ISTE Website",
-    type: "WEB DEVELOPMENT",
-    description: "A web presence and team-section work for the ISTE student community.",
-    tags: ["HTML", "CSS", "JavaScript"],
-    href: "https://github.com/abhinavraj-ar/ISTE-home"
-  },
-  {
-    number: "04",
-    name: "EV.IO Game",
-    type: "GAME / WEB",
-    description: "A game-related web project exploring interactive browser experiences.",
-    tags: ["TypeScript"],
-    href: "https://github.com/abhinavraj-ar/EV.IO-Game"
+    href: "https://abhinavraj-ar.github.io/Dooring_Defense/"
   }
 ];
 
@@ -73,7 +57,7 @@ function App() {
           {[["About", "#about"], ["Work", "#work"], ["Skills", "#skills"], ["Contact", "#contact"]].map(([label, href]) =>
             <a key={label} href={href} onClick={closeMenu}>{label}</a>
           )}
-          <a className="nav-cta" href="mailto:hello@abhinavraj.dev">Let's talk <ArrowUpRight size={14} /></a>
+          <a className="nav-cta" href="mailto:abhinavraj049@gmail.com">Let's talk <ArrowUpRight size={14} /></a>
         </nav>
       </header>
 
