@@ -123,7 +123,9 @@ function App() {
                     <div className="visual-grid" />
                     {project.featured
                       ? <><img className="voxel-screenshot" src="./voxelstrike-gameplay.png" alt="Voxelstrike 3D first-person gameplay screenshot" /><span className="scene-caption">VOXELSTRIKE / TACTICAL FPS</span></>
-                      : <div className="project-symbol">{project.number === "02" ? <Layers3 /> : project.number === "03" ? <Code2 /> : <Gamepad2 />}</div>}
+                      : project.number === "02"
+                        ? <img className="voxel-screenshot" src="./dooring.png" alt="Dooring Defense radar sensing dashboard" />
+                        : <div className="project-symbol">{project.number === "03" ? <Code2 /> : <Gamepad2 />}</div>}
                     <span className="visual-number">{project.number}</span>
                   </div>
                   <div className="project-info">
